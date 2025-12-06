@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "AIFit Planner",
+    "slug": "aifit-planner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aifit.planner"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.aifit.planner"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to analyze body composition."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#00FFC3"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
